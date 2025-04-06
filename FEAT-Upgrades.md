@@ -54,6 +54,10 @@ The use of the software is straightforward:
 * Data is collected to "FEAT.csv" file. Copy and rename this file, then delete the old file before beginning a new experiment.
 * Flow and temperature screens can be accessed through sidebar (Fig. 7).
 
+[sidebar](https://private-user-images.githubusercontent.com/25122113/430698483-43d6f94c-eb2a-4ae9-a7ee-b2820a244644.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDM5MzgzNzcsIm5iZiI6MTc0MzkzODA3NywicGF0aCI6Ii8yNTEyMjExMy80MzA2OTg0ODMtNDNkNmY5NGMtZWIyYS00YWU5LWE3ZWUtYjI4MjBhMjQ0NjQ0LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA0MDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNDA2VDExMTQzN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTAyNWFhYmVjNjQ0OTU5ZTQ4N2I4ZGMzYWE0NGQzZjNiOWQ4NWI4ZmYxOWUzMzcyNDlkNGIxMmU1OWNjNzNlN2ImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.gScy89vmIuEaXVbTbfAN5vz6yGWsiPfT3NtE-EThlE8)
+
+Figure 7: Pull the sidebar down under the "Control" menu to access other measurement screens.
+
 
 
 
