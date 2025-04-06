@@ -36,5 +36,5 @@ Another code in this repository, flows.json, contains the control processes and 
 
 ## Software Instructions
 ### Step 1: open the terminal and start node-red
-[Open the terminal,](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/8), type node-red at the cursor, and press enter. Node red starts in a few moments. Do not close the terminal. You can minimize the terminal window and run it in the background, but do not close it.
+[Open the terminal,](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/8), type _node-red_ at the cursor, and press enter. Node red starts in a few moments. Do not close the terminal. You can minimize the terminal window and run it in the background, but do not close it.
 
