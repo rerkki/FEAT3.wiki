@@ -3,4 +3,6 @@ The FEAT instrument, used at Kemira Poland, was delivered to Kemira Espoo for up
 
 The upgrade was started in late 2024 after the arrival of the flow meter.
 
+# Upgrade Plan
+During the quote process of the project, there was two options; 1) either to upgrade the original FEAT using as much original components as possible, or 2) to make a total rebuild utilizing only the usable components from the old FEAT.
 
