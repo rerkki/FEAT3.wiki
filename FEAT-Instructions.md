@@ -19,7 +19,8 @@ Figure 2: Insulated and ventilated chamber around the connector box.
 
 The transmitter of the flow meter was installed into electronics cabinet, as shown in Fig. 3. The transmitter is quite large and heavy, but it fit quite well into the cabinet.
 
-
+![Figure 3: Transmitter, shunt resistor board and Controllino PLC.](https://private-user-images.githubusercontent.com/25122113/430693085-43db201f-be49-419c-97fa-8bf49a146a6a.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDM5MzQyMDIsIm5iZiI6MTc0MzkzMzkwMiwicGF0aCI6Ii8yNTEyMjExMy80MzA2OTMwODUtNDNkYjIwMWYtYmU0OS00MTljLTk3ZmEtOGJmNDlhMTQ2YTZhLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA0MDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNDA2VDEwMDUwMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTk4MTc0YTgwZjQ3MDQ1NjgwYWI4ZTc0ZTYxNTg1N2U2NWRlNTMyMDZjNzliN2Y3YTI4N2QxMTFiZDFjZGU3ZWMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.n0E8lTPtpzBy8S990_79mqV4D410moxO4krsRvt5JlI)
+Figure 3: Transmitter, shunt resistor board and Controllino PLC.
 
 The transmitter provides current outputs (4 - 20 mA) for flow, density and temperature, and the current signals have to be converted to voltage signals using a standard 250 Ohm shunt resistors. In addition to shunt resistors, 4.7 kOhm overload resistors were added to protect inputs of the Controllino PLC. To simplify the connections, a simple circuit board was done for shunt & protection resistors. The connection between and output from transmitter to the PLC is shown in Fig. 4.
 
