@@ -41,3 +41,6 @@ Another code in this repository, flows.json, contains the control processes and 
 ### Step 2: open the web browser and the user interface
 Open the web browser (Chromium). Go to address line and type address _localhost:1880/ui_ and the user interface opens (Fig 5). You can also access the flow editor page in the address _localhost:1880_ (Fig. 6).
 
+![UI](https://private-user-images.githubusercontent.com/25122113/430697538-aab7fbf7-9bd3-4f08-b8da-6e781c596fb9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDM5Mzc0MjIsIm5iZiI6MTc0MzkzNzEyMiwicGF0aCI6Ii8yNTEyMjExMy80MzA2OTc1MzgtYWFiN2ZiZjctOWJkMy00ZjA4LWI4ZGEtNmU3ODFjNTk2ZmI5LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA0MDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNDA2VDEwNTg0MlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWVkMWUxZDQ3OTRjZjc4YzU5ZmMzNjUxODk5OTE1ZWExYTg3ZGFiODRmZDc2YmQzMjY2NDQ3NzQ4YmRmNjI1ZDEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.o_0poNZPUxAAdlu8WHPTryfqPCL3WkbyAhKLK1AOlVw)
+Figure 5: User interface of FEAT software.
+
