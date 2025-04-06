@@ -32,3 +32,5 @@ Controllino Maxi is used as datalogger. [Technical information can be found from
 
 The code in the PLC performs the tasks of reading the signals from Emerson transmitter and providing them to computer via USB cable as standard JSON messages.
 
+Another code in this repository, flows.json, contains the control processes and user interface for controlling the FEAT. This software has been programmed using [Node Red](https://nodered.org/), which is an open-source tool for programming data/automation processes and user interfaces.
+
