@@ -28,5 +28,7 @@ The transmitter provides current outputs (4 - 20 mA) for flow, density and tempe
 Figure 4: Connection between Emerson transmitter and Controllino PLC. Only one connection is shown, all three connections are similar.
 
 # Software
-Controllino Maxi is used as datalogger. [Technical information can be found from here.](https://www.controllino.com/product-category/controllers/maxi/?gad_source=1&gclid=CjwKCAjwzMi_BhACEiwAX4YZUKSIgfSKijWdWADb60PbhNxr0N7qQHXWo4gpXH9uc8ZZ_oMW5pU7QRoCmbEQAvD_BwE) 
+Controllino Maxi is used as datalogger. [Technical information can be found from here.](https://www.controllino.com/product-category/controllers/maxi/?gad_source=1&gclid=CjwKCAjwzMi_BhACEiwAX4YZUKSIgfSKijWdWADb60PbhNxr0N7qQHXWo4gpXH9uc8ZZ_oMW5pU7QRoCmbEQAvD_BwE) The code for this PLC, FEAT.ino, is in this repository and can be edited (if necessary) and uploaded to PLC using Arduino IDE.
+
+The code in the PLC performs the tasks of reading the signals from Emerson transmitter and providing them to computer via USB cable as standard JSON messages.
 
