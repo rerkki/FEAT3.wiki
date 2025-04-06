@@ -19,6 +19,8 @@ Figure 2: Insulated and ventilated chamber around the connector box.
 
 The transmitter of the flow meter was installed into electronics cabinet, as shown in Fig. 3. The transmitter is quite large and heavy, but it fit quite well into the cabinet.
 
+
+
 The transmitter provides current outputs (4 - 20 mA) for flow, density and temperature, and the current signals have to be converted to voltage signals using a standard 250 Ohm shunt resistors. In addition to shunt resistors, 4.7 kOhm overload resistors were added to protect inputs of the Controllino PLC. To simplify the connections, a simple circuit board was done for shunt & protection resistors. The connection between and output from transmitter to the PLC is shown in Fig. 4.
 
 
