@@ -38,3 +38,6 @@ Another code in this repository, flows.json, contains the control processes and 
 ### Step 1: open the terminal and start node-red
 [Open the terminal,](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/8), type _node-red_ at the cursor, and press enter. Node red starts in a few moments. Do not close the terminal. You can minimize the terminal window and run it in the background, but do not close it.
 
+### Step 2: open the web browser and the user interface
+Open the web browser (Chromium). Go to address line and type address _localhost:1880/ui_ and the user interface opens (Fig 5). You can also access the flow editor page in the address _localhost:1880_ (Fig. 6).
+
