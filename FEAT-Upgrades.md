@@ -3,7 +3,7 @@ The FEAT instrument, used at Kemira Poland, was delivered to Kemira Espoo for up
 
 The upgrade was started in late 2024 after the arrival of the flow meter.
 
-# Upgrade Project
+# Technical Upgrades
 During the quote process of the project, there was two options; 1) either to upgrade the original FEAT using as much original components as possible, or 2) to make a total rebuild utilizing only the usable components from the old FEAT. Option 1 was selected. One reason for this was that dismantling the pump/piping system was impossible due to risk of damaging the pump; hydraulic locking glue has been used for sealing the pipes to pump, and detaching the pipes would certainly damage the pump. Another reason for going with the first option was saving money and time.
 
 Because the piping system could not be dismantled, the flow meter could not be installed using weldable pipe connectors. Thus, as shown in Fig. 1, the flow meter had to be installed using tubes, that are made of reinforced silicone rubber. These tubes are of hydraulic grade and withstand high temperatures.
@@ -27,6 +27,6 @@ The transmitter provides current outputs (4 - 20 mA) for flow, density and tempe
 ![Connection between Emerson transmitter and Controllino PLC. Only one connection is shown, all three connections are similar.](https://private-user-images.githubusercontent.com/25122113/430695252-0db0f19e-6489-4a65-b026-8a8e6309b67a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDM5MzUxNDEsIm5iZiI6MTc0MzkzNDg0MSwicGF0aCI6Ii8yNTEyMjExMy80MzA2OTUyNTItMGRiMGYxOWUtNjQ4OS00YTY1LWIwMjYtOGE4ZTYzMDliNjdhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA0MDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNDA2VDEwMjA0MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTc1ODdlOTgzN2UxMzFmODk4YmI4NTJlMmEzYWU2ZTZjZTY3N2JjOTFlMjE4NGQxN2RhNTM1ZDA1YWYyYzY3MGUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.AmfpcbiyiDteWA0CbnvDxkD1_1WL4YRjMF26BKEjXZg)
 Figure 4: Connection between Emerson transmitter and Controllino PLC. Only one connection is shown, all three connections are similar.
 
-
+# Software
 
 
