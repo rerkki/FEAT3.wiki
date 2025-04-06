@@ -34,3 +34,7 @@ The code in the PLC performs the tasks of reading the signals from Emerson trans
 
 Another code in this repository, flows.json, contains the control processes and user interface for controlling the FEAT. This software has been programmed using [Node Red](https://nodered.org/), which is an open-source tool for programming data/automation processes and user interfaces.
 
+## Software Instructions
+### Step 1: open the terminal and start node-red
+[Open the terminal,](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/8), type node-red at the cursor, and press enter. Node red starts in a few moments. Do not close the terminal. You can minimize the terminal window and run it in the background, but do not close it.
+
