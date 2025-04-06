@@ -13,6 +13,8 @@ Figure 1: Installation of flow meter.
 
 The wiring connector part of the flow meter does not withstand temperatures above 60 C, Emerson strictly warns predisposing the connector part to temperatures above 60 C. Thus, as shown in Fig. 2, a ventilated insulation chamber had to be built around the connector part. With this precaution, the flow meter can be used in temperatures well above 60 C.
 
+![Figure 2: Insulated and ventilated chamber around the connector box.](https://private-user-images.githubusercontent.com/25122113/430693083-2eb064be-952b-43fc-8b8a-177b935d7d39.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDM5MzMyMjksIm5iZiI6MTc0MzkzMjkyOSwicGF0aCI6Ii8yNTEyMjExMy80MzA2OTMwODMtMmViMDY0YmUtOTUyYi00M2ZjLThiOGEtMTc3YjkzNWQ3ZDM5LmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA0MDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNDA2VDA5NDg0OVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIwNWQzMjcwMWQzNThmNzA4YjEzNTBmMjIwMWE1YmIxZWMxZTYyNTMzZWZmY2Q0MDU1NWRkNDUzMTcwZmQ0NmEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.2220EG1wuw0VpKvvyD_vOLqh07Sz3MPKYk661C3Go5Q)
+Figure 2: Insulated and ventilated chamber around the connector box.
 
 
 
