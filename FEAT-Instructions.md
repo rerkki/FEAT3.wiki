@@ -4,5 +4,6 @@ The FEAT instrument, used at Kemira Poland, was delivered to Kemira Espoo for up
 The upgrade was started in late 2024 after the arrival of the flow meter.
 
 # Upgrade Plan
-During the quote process of the project, there was two options; 1) either to upgrade the original FEAT using as much original components as possible, or 2) to make a total rebuild utilizing only the usable components from the old FEAT.
+During the quote process of the project, there was two options; 1) either to upgrade the original FEAT using as much original components as possible, or 2) to make a total rebuild utilizing only the usable components from the old FEAT. Option 1 was selected. One reason for this was that dismantling the pump/piping system was impossible due to risk of damaging the pump; hydraulic locking glue has been used for sealing the pipes to pump, and detaching the pipes would damage the pump. Another reason for going with the first option was saving money and time.
+
 
