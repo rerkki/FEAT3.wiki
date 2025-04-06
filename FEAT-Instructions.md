@@ -6,6 +6,8 @@ The upgrade was started in late 2024 after the arrival of the flow meter.
 # Upgrade Plan
 During the quote process of the project, there was two options; 1) either to upgrade the original FEAT using as much original components as possible, or 2) to make a total rebuild utilizing only the usable components from the old FEAT. Option 1 was selected. One reason for this was that dismantling the pump/piping system was impossible due to risk of damaging the pump; hydraulic locking glue has been used for sealing the pipes to pump, and detaching the pipes would certainly damage the pump. Another reason for going with the first option was saving money and time.
 
-Because the piping system could not be dismantled, the flow meter could not be installed using weldable pipe connectors. Thus, the flow meter had to be installed using tubes, that are made of reinforced silicone rubber. These tubes are hydraulic grade and withstand high temperatures
+Because the piping system could not be dismantled, the flow meter could not be installed using weldable pipe connectors. Thus, the flow meter had to be installed using tubes, that are made of reinforced silicone rubber. These tubes are of hydraulic grade and withstand high temperatures.
+
+The wiring connector part of the flow meter does not withstand temperatures above 60 C, Emerson strictly warns predisposing the connector part to temperatures above 60 C. Thus, a ventilated insulation chamber had to be built around the connector part. With this precaution, the flow meter can be used in temperatures well above 60 C.
 
 
