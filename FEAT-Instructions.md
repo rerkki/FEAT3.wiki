@@ -3,7 +3,7 @@ The FEAT instrument, used at Kemira Poland, was delivered to Kemira Espoo for up
 
 The upgrade was started in late 2024 after the arrival of the flow meter.
 
-# Upgrade Plan
+# Upgrade Project
 During the quote process of the project, there was two options; 1) either to upgrade the original FEAT using as much original components as possible, or 2) to make a total rebuild utilizing only the usable components from the old FEAT. Option 1 was selected. One reason for this was that dismantling the pump/piping system was impossible due to risk of damaging the pump; hydraulic locking glue has been used for sealing the pipes to pump, and detaching the pipes would certainly damage the pump. Another reason for going with the first option was saving money and time.
 
 Because the piping system could not be dismantled, the flow meter could not be installed using weldable pipe connectors. Thus, as shown in Fig. 1, the flow meter had to be installed using tubes, that are made of reinforced silicone rubber. These tubes are of hydraulic grade and withstand high temperatures.
@@ -14,9 +14,12 @@ Figure 1: Installation of flow meter.
 
 The wiring connector part of the flow meter does not withstand temperatures above 60 C, Emerson strictly warns predisposing the connector part to temperatures above 60 C. Thus, as shown in Fig. 2, a ventilated insulation chamber had to be built around the connector part. With this precaution, the flow meter can be used in temperatures well above 60 C.
 
-
 ![Figure 2: Insulated and ventilated chamber around the connector box.](https://private-user-images.githubusercontent.com/25122113/430693083-2eb064be-952b-43fc-8b8a-177b935d7d39.jpg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDM5MzMyMjksIm5iZiI6MTc0MzkzMjkyOSwicGF0aCI6Ii8yNTEyMjExMy80MzA2OTMwODMtMmViMDY0YmUtOTUyYi00M2ZjLThiOGEtMTc3YjkzNWQ3ZDM5LmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTA0MDYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwNDA2VDA5NDg0OVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWIwNWQzMjcwMWQzNThmNzA4YjEzNTBmMjIwMWE1YmIxZWMxZTYyNTMzZWZmY2Q0MDU1NWRkNDUzMTcwZmQ0NmEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.2220EG1wuw0VpKvvyD_vOLqh07Sz3MPKYk661C3Go5Q)
 Figure 2: Insulated and ventilated chamber around the connector box.
+
+The transmitter of the flow meter was installed into electronics cabinet, as shown in Fig. 3. The transmitter is quite large and heavy, but it fit quite well into the cabinet.
+
+The transmitter provides current outputs (4 - 20 mA) for flow, density and temperature, and the current signals have to be converted to voltage signals using a standard 250 Ohm shunt resistors. In addition to shunt resistors, 4.7 kOhm overload resistors were added to protect inputs of the Controllino PLC. To simplify the connections, a simple circuit board was done for shunt & protection resistors. The connection between and output from transmitter to the PLC is shown in Fig. 4.
 
 
 
